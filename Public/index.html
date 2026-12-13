@@ -3,26 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI College Assistant</title>
+  <title>AI College Assistant | GIET, Baniatangi</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="chat">
-    <h2>AI College Assistant</h2>
+    <header>
+      <h1>GIET, Baniatangi</h1>
+      <p>AI College Assistant</p>
+    </header>
     <div class="quick">
-      <button class="chip" data-q="B.Tech aur Diploma ki fees kitni hai?">Fees</button>
-      <button class="chip" data-q="Exam kab hai?">Exam</button>
-      <button class="chip" data-q="Placement mein kaun si companies aati hain?">Placement</button>
-      <button class="chip" data-q="Office aur library ka timing kya hai?">Timing</button>
-      <button class="chip" data-q="College ka phone number aur email kya hai?">Contact</button>
+      <button class="chip" data-key="fees">Fees</button>
+      <button class="chip" data-key="exam">Exam</button>
+      <button class="chip" data-key="placement">Placement</button>
+      <button class="chip" data-key="timing">Timing</button>
+      <button class="chip" data-key="contact">Contact</button>
+      <button class="chip" data-key="notices">Notices</button>
     </div>
-    <div id="messages"></div>
+    <div id="messages">
+      <div class="msg bot">Namaste! Main GIET ka AI Assistant hu. Fees, exam, placement, notices ya kuchh bhi poochho. You can also ask in English.</div>
+    </div>
     <div class="input-row">
-      <input id="input" placeholder="Apna sawaal likho..." autocomplete="off">
+      <input id="input" placeholder="Apna sawaal likho / Type your question..." autocomplete="off">
       <button id="send">Send</button>
     </div>
   </div>
   <script src="script.js"></script>
 </body>
 </html>
-
