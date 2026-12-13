@@ -11,7 +11,13 @@
   },
   "exam_dates": "19 December 2026",
   "admission": "Admission April se May tak chalta hai",
-  "notices": "Abhi koi notice add nahi hua hai",
+  "notices": [
+    {
+      "title": "Exam form bharne ki aakhri date",
+      "date": "10/12/2026",
+      "details": "Semester exam ka form 15 December tak bharna hai."
+    }
+  ],
   "office_timing": "Subah 10 baje se shaam 4 baje tak",
   "library_timing": "Subah 10 baje se shaam 6 baje tak",
   "contact": {
