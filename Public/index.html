@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI College Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="chat">
+    <h2>AI College Assistant</h2>
+    <div class="quick">
+      <button class="chip" data-q="B.Tech aur Diploma ki fees kitni hai?">Fees</button>
+      <button class="chip" data-q="Exam kab hai?">Exam</button>
+      <button class="chip" data-q="Placement mein kaun si companies aati hain?">Placement</button>
+      <button class="chip" data-q="Office aur library ka timing kya hai?">Timing</button>
+      <button class="chip" data-q="College ka phone number aur email kya hai?">Contact</button>
+    </div>
+    <div id="messages"></div>
+    <div class="input-row">
+      <input id="input" placeholder="Apna sawaal likho..." autocomplete="off">
+      <button id="send">Send</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

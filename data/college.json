@@ -1,0 +1,28 @@
+{
+  "name": "GIET, Baniatangi",
+  "courses": {
+    "B.Tech": ["CSE", "EACE", "ECE", "Mechanical", "Civil", "Electrical"],
+    "Diploma": "Diploma programs available (branches ki list abhi add nahi hui)"
+  },
+  "fees": {
+    "B.Tech": "Rs. 1,35,000 per year",
+    "Diploma": "Rs. 1,25,000 per year",
+    "hostel": "Rs. 35,000 per year"
+  },
+  "exam_dates": "19 December 2026",
+  "admission": "Admission April se May tak chalta hai",
+  "notices": "Abhi koi notice add nahi hua hai",
+  "office_timing": "Subah 10 baje se shaam 4 baje tak",
+  "library_timing": "Subah 10 baje se shaam 6 baje tak",
+  "contact": {
+    "phone": "9937860139",
+    "email": "info@giet.edu.in"
+  },
+  "placements": [
+    "PRODESK IT: 5.5 LPA",
+    "Pie Infotech: 8 LPA",
+    "Web Media: 3 LPA",
+    "Cognizant: 3 LPA",
+    "CVENT: 6 LPA"
+  ]
+}
