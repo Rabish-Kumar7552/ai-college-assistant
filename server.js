@@ -46,7 +46,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // Pehla model busy ho (503), limit lage (429) ya jawab na de (timeout) to doosre model pe jata hai
 async function callGemini(body) {
-  const models = [process.env.GEMINI_MODEL, process.env.GEMINI_FALLBACK_MODEL].filter(Boolean);
+  const models = [process.env.GEMINI_MODEL, ...(process.env.GEMINI_FALLBACK_MODEL || '').split(',')].map((m) => m.trim()).filter(Boolean);
   let response, data;
 
   for (const model of models) {
@@ -136,3 +136,4 @@ app.post('/chat', async (req, res) => {
 
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => console.log('Server chal raha hai, port ' + PORT));
+
